@@ -1,0 +1,7 @@
+:HL["/bay-academy-demo/_next/static/chunks/3l1kx99dyigki.css","style"]
+:HL["/bay-academy-demo/_next/static/media/db4845a53d7a5ff7-s.p.1wc2mf9hp9pav.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bay-academy-demo/_next/static/media/f6263c8d598e03d2-s.p.2f6i6rjizi5dm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"dji-mini-5-pro","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"store","h":64,"c":"$Q2"}]]
+0:{"b":"LB2xI8Iy_feWly8wVNeCB","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
